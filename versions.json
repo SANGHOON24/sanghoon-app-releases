@@ -1,14 +1,14 @@
 {
-  "hoon-suite": "1.0.21",
-  "file-explorer": "0.1.53",
-  "capture-editor": "1.2.32",
-  "image-viewer": "1.7.12",
-  "file-finder": "1.0.30",
-  "mouse-trail": "1.4.5",
-  "date:file-explorer": "2026.12.9",
-  "date:capture-editor": "2026.12.15",
-  "date:image-viewer": "2026.12.9",
-  "date:file-finder": "2026.12.8",
-  "date:mouse-trail": "2026.12.3",
-  "date:hoon-suite": "2026.12.15"
+  "hoon-suite": "1.0.22",
+  "file-explorer": "0.1.54",
+  "capture-editor": "1.2.33",
+  "image-viewer": "1.7.13",
+  "file-finder": "1.0.31",
+  "mouse-trail": "1.4.6",
+  "date:file-explorer": "2026.12.18",
+  "date:capture-editor": "2026.12.18",
+  "date:image-viewer": "2026.12.18",
+  "date:file-finder": "2026.12.18",
+  "date:mouse-trail": "2026.12.18",
+  "date:hoon-suite": "2026.12.18"
 }
