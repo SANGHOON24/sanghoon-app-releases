@@ -1,14 +1,14 @@
 {
-  "hoon-suite": "1.0.27",
+  "hoon-suite": "1.0.28",
   "file-explorer": "0.1.56",
   "capture-editor": "1.2.35",
   "image-viewer": "1.7.14",
-  "file-finder": "1.0.32",
+  "file-finder": "1.0.33",
   "mouse-trail": "1.4.7",
   "date:file-explorer": "2026.12.30",
   "date:capture-editor": "2026.12.27",
   "date:image-viewer": "2026.12.22",
-  "date:file-finder": "2026.12.22",
+  "date:file-finder": "2026.12.31",
   "date:mouse-trail": "2026.12.22",
-  "date:hoon-suite": "2026.12.30"
+  "date:hoon-suite": "2026.12.31"
 }
